@@ -1,0 +1,11 @@
+# AdminPanel for Fedora, AlmaLinux and Rocky Linux. Install it with:
+#   sudo curl -fsSL -o /etc/yum.repos.d/adminpanel.repo https://kofas3690.github.io/apt/rpm/adminpanel.repo
+# dnf shows the key's fingerprint the first time: it must be 824670AEDF4D6E09B9DBCA583C5046BCCA01F9F7
+[adminpanel]
+name=AdminPanel
+baseurl=https://kofas3690.github.io/apt/rpm
+enabled=1
+gpgcheck=1
+repo_gpgcheck=1
+gpgkey=https://kofas3690.github.io/apt/key.asc
+includepkgs=adminpanel
