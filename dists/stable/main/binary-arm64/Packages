@@ -2599,6 +2599,29 @@ Description: Web administration panel for Ubuntu and Debian servers
 
 Package: adminpanel
 Architecture: all
+Version: 7.9.45
+Priority: optional
+Section: admin
+Maintainer: Admin Panel <admin@localhost>
+Installed-Size: 4960
+Depends: python3 (>= 3.10), python3-venv, python3-yaml, nginx, openssl, sudo, curl, iproute2, util-linux, systemd, openssh-client, openssh-server, rsync, systemd-sysv, adduser, passwd, procps, kmod, apt, dpkg, tar, e2fsprogs, iputils-ping, iputils-tracepath, bind9-dnsutils | dnsutils, cron | cron-daemon, ufw, fail2ban, smartmontools, unattended-upgrades
+Recommends: certbot, python3-certbot-nginx, cifs-utils, nfs-common, parted, lvm2, xfsprogs, mdadm, cryptsetup, open-iscsi, wireguard-tools, multipath-tools, targetcli-fb, dmidecode, util-linux-extra, chrony | systemd-timesyncd
+Suggests: docker.io | podman, docker-compose-v2 | docker-compose-plugin, mariadb-client | mysql-client, postgresql-client, squid, msmtp-mta | mail-transport-agent, desktop-base
+Filename: pool/main/a/adminpanel/adminpanel_7.9.45_all.deb
+Size: 830060
+MD5sum: 3b7443d61980a6c9a4b80bab4e410645
+SHA1: 7418f0a73cc3bcff562daa55af0f63b8836acc14
+SHA256: 11725e35fea85f24add12e8a0bf4fec66303e7261b01cb755a37971c48e81b63
+SHA512: a9c885b023fcbd638201eb4cf86049da8c13562fd93b6e62094a63dafb3caf75943c02fa54106a2ed3aa991f6fc3de2132f00c097ecc59b7fc8beb4f0f171c1c
+Description: Web administration panel for Ubuntu and Debian servers
+ A browser-based control panel: system overview, services, logs, software
+ updates, firewall, accounts, storage (partitions, LVM, RAID, encryption,
+ iSCSI), networking (interfaces, VLAN, bridges, bonds, VPN, proxy), a file
+ manager and a terminal. Privileged actions run through small root helpers
+ with strict validation. After installing, run: sudo adminpanel-setup
+
+Package: adminpanel
+Architecture: all
 Version: 7.9.46
 Priority: optional
 Section: admin
