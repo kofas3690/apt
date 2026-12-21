@@ -4,60 +4,60 @@ Hash: SHA512
 Architectures: all amd64 arm64 armhf
 Codename: stable
 Components: main
-Date: Mon, 21 Dec 2026 18:28:23 +0000
+Date: Mon, 21 Dec 2026 18:59:12 +0000
 Description: AdminPanel, a web control panel for Ubuntu and Debian servers
 Label: AdminPanel
 Origin: AdminPanel
 Suite: stable
 MD5Sum:
- cf3624a9db10f3a24d81885798ee766c           218153 main/binary-all/Packages
- 2ef413942dc8dc7862fe6e5a35f02a76            25554 main/binary-all/Packages.gz
- cf3624a9db10f3a24d81885798ee766c           218153 main/binary-amd64/Packages
- 2ef413942dc8dc7862fe6e5a35f02a76            25554 main/binary-amd64/Packages.gz
- cf3624a9db10f3a24d81885798ee766c           218153 main/binary-arm64/Packages
- 2ef413942dc8dc7862fe6e5a35f02a76            25554 main/binary-arm64/Packages.gz
- cf3624a9db10f3a24d81885798ee766c           218153 main/binary-armhf/Packages
- 2ef413942dc8dc7862fe6e5a35f02a76            25554 main/binary-armhf/Packages.gz
+ b022348f3d1d25b16a8976d557807d35           219881 main/binary-all/Packages
+ 9e0b466f83b0863b7127a7be692a020d            25740 main/binary-all/Packages.gz
+ b022348f3d1d25b16a8976d557807d35           219881 main/binary-amd64/Packages
+ 9e0b466f83b0863b7127a7be692a020d            25740 main/binary-amd64/Packages.gz
+ b022348f3d1d25b16a8976d557807d35           219881 main/binary-arm64/Packages
+ 9e0b466f83b0863b7127a7be692a020d            25740 main/binary-arm64/Packages.gz
+ b022348f3d1d25b16a8976d557807d35           219881 main/binary-armhf/Packages
+ 9e0b466f83b0863b7127a7be692a020d            25740 main/binary-armhf/Packages.gz
 SHA1:
- 7313a3390aad79aeeabf001d1efe0e152a20dc8a           218153 main/binary-all/Packages
- 8e3baa1778e8d03137222ce0a93eaf134f78100a            25554 main/binary-all/Packages.gz
- 7313a3390aad79aeeabf001d1efe0e152a20dc8a           218153 main/binary-amd64/Packages
- 8e3baa1778e8d03137222ce0a93eaf134f78100a            25554 main/binary-amd64/Packages.gz
- 7313a3390aad79aeeabf001d1efe0e152a20dc8a           218153 main/binary-arm64/Packages
- 8e3baa1778e8d03137222ce0a93eaf134f78100a            25554 main/binary-arm64/Packages.gz
- 7313a3390aad79aeeabf001d1efe0e152a20dc8a           218153 main/binary-armhf/Packages
- 8e3baa1778e8d03137222ce0a93eaf134f78100a            25554 main/binary-armhf/Packages.gz
+ 895a0274057b8923d91cb425a2553c6da374a446           219881 main/binary-all/Packages
+ f0e6e8814a0a7221072804a1469535f7943149f1            25740 main/binary-all/Packages.gz
+ 895a0274057b8923d91cb425a2553c6da374a446           219881 main/binary-amd64/Packages
+ f0e6e8814a0a7221072804a1469535f7943149f1            25740 main/binary-amd64/Packages.gz
+ 895a0274057b8923d91cb425a2553c6da374a446           219881 main/binary-arm64/Packages
+ f0e6e8814a0a7221072804a1469535f7943149f1            25740 main/binary-arm64/Packages.gz
+ 895a0274057b8923d91cb425a2553c6da374a446           219881 main/binary-armhf/Packages
+ f0e6e8814a0a7221072804a1469535f7943149f1            25740 main/binary-armhf/Packages.gz
 SHA256:
- 74f6be39009bab1083365c7b25b55821ec90c009c97594e7a7d5010bd7054645           218153 main/binary-all/Packages
- dfe50e6d13633aa448bdee98c530c2355113ffeca3f8d90a1d988d238c1fc102            25554 main/binary-all/Packages.gz
- 74f6be39009bab1083365c7b25b55821ec90c009c97594e7a7d5010bd7054645           218153 main/binary-amd64/Packages
- dfe50e6d13633aa448bdee98c530c2355113ffeca3f8d90a1d988d238c1fc102            25554 main/binary-amd64/Packages.gz
- 74f6be39009bab1083365c7b25b55821ec90c009c97594e7a7d5010bd7054645           218153 main/binary-arm64/Packages
- dfe50e6d13633aa448bdee98c530c2355113ffeca3f8d90a1d988d238c1fc102            25554 main/binary-arm64/Packages.gz
- 74f6be39009bab1083365c7b25b55821ec90c009c97594e7a7d5010bd7054645           218153 main/binary-armhf/Packages
- dfe50e6d13633aa448bdee98c530c2355113ffeca3f8d90a1d988d238c1fc102            25554 main/binary-armhf/Packages.gz
+ 0ceb864dabb2bcfa4ae271f15cc6cdc886b020a63cac1ac7050c264c4e7f3070           219881 main/binary-all/Packages
+ 709f1e27836b68e4e3d7bc1f3489e06bb29f6fb47b365775afd220500659268d            25740 main/binary-all/Packages.gz
+ 0ceb864dabb2bcfa4ae271f15cc6cdc886b020a63cac1ac7050c264c4e7f3070           219881 main/binary-amd64/Packages
+ 709f1e27836b68e4e3d7bc1f3489e06bb29f6fb47b365775afd220500659268d            25740 main/binary-amd64/Packages.gz
+ 0ceb864dabb2bcfa4ae271f15cc6cdc886b020a63cac1ac7050c264c4e7f3070           219881 main/binary-arm64/Packages
+ 709f1e27836b68e4e3d7bc1f3489e06bb29f6fb47b365775afd220500659268d            25740 main/binary-arm64/Packages.gz
+ 0ceb864dabb2bcfa4ae271f15cc6cdc886b020a63cac1ac7050c264c4e7f3070           219881 main/binary-armhf/Packages
+ 709f1e27836b68e4e3d7bc1f3489e06bb29f6fb47b365775afd220500659268d            25740 main/binary-armhf/Packages.gz
 SHA512:
- 10ddf273ff1b97fcef35e10fe120436a414608da3e4d60dd11a0d63caa46249c6807ca30b3de405262d83be3a029baf0ffcf4a685eabad1156b1d04cc87adb94           218153 main/binary-all/Packages
- 4d1067e8f9a9c3e93e7aaee675d84c8ad6f6db894294b1f53f00f857d2a9c9b3423306708bbfb35043d73d943d408c3a85c390dd3763d8d2f787b86bbe80fea0            25554 main/binary-all/Packages.gz
- 10ddf273ff1b97fcef35e10fe120436a414608da3e4d60dd11a0d63caa46249c6807ca30b3de405262d83be3a029baf0ffcf4a685eabad1156b1d04cc87adb94           218153 main/binary-amd64/Packages
- 4d1067e8f9a9c3e93e7aaee675d84c8ad6f6db894294b1f53f00f857d2a9c9b3423306708bbfb35043d73d943d408c3a85c390dd3763d8d2f787b86bbe80fea0            25554 main/binary-amd64/Packages.gz
- 10ddf273ff1b97fcef35e10fe120436a414608da3e4d60dd11a0d63caa46249c6807ca30b3de405262d83be3a029baf0ffcf4a685eabad1156b1d04cc87adb94           218153 main/binary-arm64/Packages
- 4d1067e8f9a9c3e93e7aaee675d84c8ad6f6db894294b1f53f00f857d2a9c9b3423306708bbfb35043d73d943d408c3a85c390dd3763d8d2f787b86bbe80fea0            25554 main/binary-arm64/Packages.gz
- 10ddf273ff1b97fcef35e10fe120436a414608da3e4d60dd11a0d63caa46249c6807ca30b3de405262d83be3a029baf0ffcf4a685eabad1156b1d04cc87adb94           218153 main/binary-armhf/Packages
- 4d1067e8f9a9c3e93e7aaee675d84c8ad6f6db894294b1f53f00f857d2a9c9b3423306708bbfb35043d73d943d408c3a85c390dd3763d8d2f787b86bbe80fea0            25554 main/binary-armhf/Packages.gz
+ 8108738a6ce3720add8b00ce5faa0b5582d7d50163ff6d704e41b54b7277cd5aced2c018782586ab215da368166160d7db044c41567109e9f04330d968d86e70           219881 main/binary-all/Packages
+ b0d067fb20c5dee0ef2f20f0d43584fddd86f655e335d6d46ca03d66b2131ffed13b43a5dfabaa0163256f22013855282a404c7f43c1bee21a6311a7add2b991            25740 main/binary-all/Packages.gz
+ 8108738a6ce3720add8b00ce5faa0b5582d7d50163ff6d704e41b54b7277cd5aced2c018782586ab215da368166160d7db044c41567109e9f04330d968d86e70           219881 main/binary-amd64/Packages
+ b0d067fb20c5dee0ef2f20f0d43584fddd86f655e335d6d46ca03d66b2131ffed13b43a5dfabaa0163256f22013855282a404c7f43c1bee21a6311a7add2b991            25740 main/binary-amd64/Packages.gz
+ 8108738a6ce3720add8b00ce5faa0b5582d7d50163ff6d704e41b54b7277cd5aced2c018782586ab215da368166160d7db044c41567109e9f04330d968d86e70           219881 main/binary-arm64/Packages
+ b0d067fb20c5dee0ef2f20f0d43584fddd86f655e335d6d46ca03d66b2131ffed13b43a5dfabaa0163256f22013855282a404c7f43c1bee21a6311a7add2b991            25740 main/binary-arm64/Packages.gz
+ 8108738a6ce3720add8b00ce5faa0b5582d7d50163ff6d704e41b54b7277cd5aced2c018782586ab215da368166160d7db044c41567109e9f04330d968d86e70           219881 main/binary-armhf/Packages
+ b0d067fb20c5dee0ef2f20f0d43584fddd86f655e335d6d46ca03d66b2131ffed13b43a5dfabaa0163256f22013855282a404c7f43c1bee21a6311a7add2b991            25740 main/binary-armhf/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEENFnpz77X6jn8Z4R01SEiqQgqI9cFAmspb8cACgkQ1SEiqQgq
-I9d1VBAAo2kPYebvbL2PDaaWIZay9ScY4HUnZCH+hrYrrnJ+G0IMFlXv4TbSWsBZ
-vsuLiyJaTzbAheh/ZNYJp6rH9XOk7kdUyMwiwEQ4UgFjd75q9twmw5sFAfJXXHNs
-81sZT+tQKeehB87HMshelF9M5Mnqr2lwintiEFbMUqqafs19xDL+/BYic9xNMnLr
-hF+Q611Gbrk9CGOihHL6fFCrzm8lVhSTvJxsNd2K2bl5xMqi7MueRIKrQkDK4ljO
-l3DGXvu8g0tBfqbg/Ci2VWgDQqN2ycqSPJaD0j3drHB4badhRd/0UPcIdeP+DVZm
-a5CzfJSTEPbftj+zdkQVkfo9+5bDnABMOsFxsjHISIc1oY/YOi92khEByosLBS39
-o8DKwvYGHTptSVwcjW9m7SkR8IATU+wpv4q35IBmn76ruOP1fm5DAF6vZHtG3ZIF
-aWcXbY8oyb5RbJftIaBqDep1phaIjQrDTPwL+vDw8JNqKXvjheMsp2iAeIHYPc7Q
-yMyp/FcJrPldJ9PUTkuvWgmNM+ZDMuw1aVSnPkpGVT17JnrQdoT761haVid3kkbb
-btxtyQJ76mhUkRDM2pjjFLrbi6o82FV4J7AUPaOCETRsOfd5t/rIyS+UUmchhKBF
-mcHOYmp+KrVtkyW4M6pIaB/baVSoy/telNoOLOREM1A9amoMGpk=
-=N/qu
+iQIzBAEBCgAdFiEENFnpz77X6jn8Z4R01SEiqQgqI9cFAmspdwAACgkQ1SEiqQgq
+I9e64xAAosgf/NIeqB0YbS99J9lSbC6kDxTMZQpdsDaqv0ZE40z6zVFf4M6yQyZO
+GrPeMVlkPXLuUneNoYav4nCL0jDrDXJxV66vkucl5aOed+E1xdpYhZsM9AAaTipD
+A7xDzNhLh0+XF7LI4q7tne2kdlUsyi5Z4JFPR2UWmNHMEsYc/n3owlnT5W7e/dI5
+1LRFjzptHH9a5Wimo77e0rUMu0olbIonnfzEq7agCs9nVAeldsCSISvl7ReDKw7F
+TGlusirpZQ7TQBFVfQADtWgXkagZHNmGF3dyePh30h25SltLHGp//a0EpG7dIMLp
+xBOyFkHPh0/gRXf5EMiooZDdloBt5iAHguLgONfNsX8e2W74ZGIeB2TebaI0D9SJ
+PKwmc6JPSd2DqaPyugWnA6I/AdX4X0pq3lt7howKEXvwX8H2vsRPUbJJ0UdCnZMD
+a3POi/UYooPyNKwcs2M7kkM5TOA1ekrm4o9Eqxjy+oolg1tb51Ny8PXadzF64FsX
+a0gq6zdv9m5ffvYu8S8SVLqa9uPD7nxZqzpBxIK2vak/aVhjS+knKnzt7nv8HYHV
+c8MwTrrUyLzQpU15yBkGGqo0ZSXEzIVhXZunicxOE189V27cYOaNTpOOMDxbOK6V
+VnSkAtLts/F+OMnGi1w6QoXDpmhQ4Y01FpPZYmjKYPHsegn9CIE=
+=MOCl
 -----END PGP SIGNATURE-----
